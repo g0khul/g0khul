@@ -2,9 +2,9 @@
 
 i obsess with details, optimized for impact
 
-i build systems that scale. python, django, databases, infrastructure. i think about how things actually work—constraints, trade-offs, failure modes.
+i build systems that scale. python, django, databases, infrastructure. i think about how things actually work; constraints, trade offs, failure modes.
 
-i prefer understanding over memorization. simple over clever. root causes over band-aids.
+i prefer understanding over memorization. simple over clever. root causes over band aids.
 
 ---
 
